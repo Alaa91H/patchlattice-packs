@@ -6,8 +6,8 @@
       "name": "Legacy 15-app runtime pack",
       "version": "0.0.1",
       "url": "https://github.com/Alaa91H/patchlattice-packs/releases/download/v0.0.1/legacy-0.0.1.plx",
-      "sha256": "4d4b22c63334e8d7d489135ea1bbe4393acb45cdb487120626de1a0c1534a745",
-      "size": 22029973,
+      "sha256": "a5e839566bb9aab68e1166b2f748b9ff38cf80c10bb01d3e10490e75a017ce4c",
+      "size": 22029991,
       "description": "Runtime ports for the 15 applications in the legacy engine."
     }
   ]
