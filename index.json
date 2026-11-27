@@ -8,6 +8,8 @@
       "url": "https://github.com/Alaa91H/patchlattice-packs/releases/download/v0.0.1/legacy-0.0.1.plx",
       "sha256": "a5e839566bb9aab68e1166b2f748b9ff38cf80c10bb01d3e10490e75a017ce4c",
       "size": 22029991,
+      "signatureAlgorithm": "SHA256withECDSA",
+      "signature": "MEUCIQDw0vBiXtU3q1/o8BQUPmfAzWgJiNE2z5tM6KWrgD7AmAIgSksBGaf4+xsdnZC2kVGQ7eDTVolZmSOs7hxS3oOf4w0=",
       "description": "Runtime ports for the 15 applications in the legacy engine."
     }
   ]
